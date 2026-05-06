@@ -8,11 +8,11 @@ public class ServidorImpl extends UnicastRemoteObject implements Servidor {
     private static ArrayList<Persona> listpersonas(){
         ArrayList<Persona> lista = new ArrayList<>();
         lista.add(new Persona(1, "Juan Perez", "fghnfjnf", "fhdfh", 570.0));
-        lista.add(new Persona(1, "Juan Perez", "fghnfjnf", "fhdfh", 570.0));
-        lista.add(new Persona(1, "Juan Perez", "fghnfjnf", "fhdfh", 570.0));
-        lista.add(new Persona(1, "Juan Perez", "fghnfjnf", "fhdfh", 570.0));
-        lista.add(new Persona(1, "Juan Perez", "fghnfjnf", "fhdfh", 570.0));
-        lista.add(new Persona(1, "Juan Perez", "fghnfjnf", "fhdfh", 570.0));
+        lista.add(new Persona(2, "Juan Perez", "fghnfjnf", "fhdfh", 570.0));
+        lista.add(new Persona(3, "Juan Perez", "fghnfjnf", "fhdfh", 570.0));
+        lista.add(new Persona(4, "Juan Perez", "fghnfjnf", "fhdfh", 570.0));
+        lista.add(new Persona(5, "Juan Perez", "fghnfjnf", "fhdfh", 570.0));
+        lista.add(new Persona(6, "Juan Perez", "fghnfjnf", "fhdfh", 570.0));
         return lista;
     }
 
